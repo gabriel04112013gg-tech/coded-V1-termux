@@ -24,6 +24,10 @@ Versão **somente terminal** do CODE para **Termux/Android**: MOD do [OpenCode](
 
 ![Repositório no GitHub](docs/github-home.png)
 
+## Modos e arquitetura
+
+Veja [MODOS.md](MODOS.md) — o que é nativo do OpenCode, o que adicionamos, a lista de agents/commands desta edição e como funciona o `coded-unlock`.
+
 ## Presente × ausente
 
 | Presente | Ausente |
